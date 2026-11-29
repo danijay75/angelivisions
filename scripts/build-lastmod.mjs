@@ -42,6 +42,11 @@ const STATIC_ROUTES = {
         "app/av-ip-switch-page/av-ip-switch-landing.tsx",
         "app/av-ip-switch-page/release.json",
     ],
+    "/av-x-scaler": [
+        "app/av-x-scaler-page/content.ts",
+        "app/av-x-scaler-page/av-x-scaler-landing.tsx",
+        "app/av-x-scaler-page/release.json",
+    ],
     // Pages légales : un slug par langue, un fichier de contenu par langue.
     "/mentions-legales": [
         "app/[lang]/mentions-legales/page.tsx",

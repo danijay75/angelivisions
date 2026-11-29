@@ -1,0 +1,8 @@
+{
+  "windowsVersion": "1.4",
+  "macVersion": "1.4",
+  "windowsInstallerUrl": "/downloads/av-x-scaler/AV-X-Scaler-1.4-windows-setup.exe",
+  "windowsPortableUrl": "/downloads/av-x-scaler/AV-X-Scaler-1.4-windows-portable.exe",
+  "macUniversalUrl": "/downloads/av-x-scaler/AV-X-Scaler-1.4-macos-universal.dmg",
+  "githubReleaseUrl": "https://github.com/danijay75/av-x-scaler/releases/tag/v1.4.0"
+}

@@ -38,6 +38,14 @@ const nextConfig = {
                     source: '/:locale(fr|en|de|es)/av-ip-switch/opengraph-image',
                     destination: '/av-ip-switch-page/:locale/opengraph-image',
                 },
+                {
+                    source: '/:locale(fr|en|de|es)/av-x-scaler',
+                    destination: '/av-x-scaler-page/:locale',
+                },
+                {
+                    source: '/:locale(fr|en|de|es)/av-x-scaler/opengraph-image',
+                    destination: '/av-x-scaler-page/:locale/opengraph-image',
+                },
                 // Les fichiers uploadés via l'admin sont servis dynamiquement
                 // par la route API (lecture depuis shared/uploads sur le VPS).
                 // Doit être en beforeFiles : en fallback, Next.js tente de
@@ -71,6 +79,22 @@ const nextConfig = {
             {
                 source: '/av-ip-switch/:locale(fr|en|de|es)',
                 destination: '/:locale/av-ip-switch',
+                permanent: true,
+            },
+            // Redirections AV X-Scaler localisé.
+            {
+                source: '/av-x-scaler',
+                destination: '/fr/av-x-scaler',
+                permanent: true,
+            },
+            {
+                source: '/av-x-scaler/:locale(fr|en|de|es)',
+                destination: '/:locale/av-x-scaler',
+                permanent: true,
+            },
+            {
+                source: '/av-xscaler',
+                destination: '/fr/av-x-scaler',
                 permanent: true,
             },
             // Anciennes URL WordPress / erreurs historiques.
