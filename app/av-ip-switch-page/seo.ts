@@ -19,8 +19,8 @@ languageAlternates["x-default"] = absolutePath("fr")
 
 const downloadUrls = [
   `${BASE_URL}/downloads/av-ip-switch/av-ip-switch-${APP_VERSION}-windows.exe`,
-  `${BASE_URL}/downloads/easy-ip-switch/easy-ip-switch-${MAC_APP_VERSION}-macos-intel.dmg`,
-  `${BASE_URL}/downloads/easy-ip-switch/easy-ip-switch-${MAC_APP_VERSION}-macos-apple-silicon.dmg`,
+  `${BASE_URL}/downloads/av-ip-switch/av-ip-switch-${MAC_APP_VERSION}-macos-intel.dmg`,
+  `${BASE_URL}/downloads/av-ip-switch/av-ip-switch-${MAC_APP_VERSION}-macos-apple-silicon.dmg`,
 ]
 
 export function buildMetadata(locale: PageLocale): Metadata {

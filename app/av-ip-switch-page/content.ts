@@ -292,7 +292,7 @@ const fr: LandingContent = {
     eyebrow: "Téléchargements",
     title: { pre: "Choisissez ", accent: "votre version" },
     description:
-      "Windows 1.4 · macOS 1.1.3 · Gratuit · Windows 8, 10 et 11 · macOS 12 ou plus récent. Le même outil, sur tous vos appareils.",
+      "Windows 1.4 · macOS 1.4 · Gratuit · Windows 8, 10 et 11 · macOS 12 ou plus récent. Le même outil, sur tous vos appareils.",
     recommended: "Recommandé pour votre appareil",
     windows: {
       title: "Windows",
@@ -349,7 +349,7 @@ const fr: LandingContent = {
       ],
     },
     sizeWindows: "135 Ko",
-    sizeMac: "1,2 Mo",
+    sizeMac: "1,3 Mo",
     freeLabel: "gratuit",
     windowsWarning: {
       eyebrow: "Windows · SmartScreen",
@@ -594,7 +594,7 @@ const en: LandingContent = {
     eyebrow: "Downloads",
     title: { pre: "Choose ", accent: "your version" },
     description:
-      "Windows 1.4 · macOS 1.1.3 · Free · Windows 8, 10 and 11 · macOS 12 or later. The same tool, on all your devices.",
+      "Windows 1.4 · macOS 1.4 · Free · Windows 8, 10 and 11 · macOS 12 or later. The same tool, on all your devices.",
     recommended: "Recommended for your device",
     windows: {
       title: "Windows",
@@ -643,7 +643,7 @@ const en: LandingContent = {
       ],
     },
     sizeWindows: "135 KB",
-    sizeMac: "1.2 MB",
+    sizeMac: "1.3 MB",
     freeLabel: "free",
     windowsWarning: {
       eyebrow: "Windows · SmartScreen",
@@ -896,7 +896,7 @@ const de: LandingContent = {
     eyebrow: "Downloads",
     title: { pre: "Wählen Sie ", accent: "Ihre Version" },
     description:
-      "Windows 1.4 · macOS 1.1.3 · Kostenlos · Windows 8, 10 und 11 · macOS 12 oder neuer. Dasselbe Tool auf allen Ihren Geräten.",
+      "Windows 1.4 · macOS 1.4 · Kostenlos · Windows 8, 10 und 11 · macOS 12 oder neuer. Dasselbe Tool auf allen Ihren Geräten.",
     recommended: "Für Ihr Gerät empfohlen",
     windows: {
       title: "Windows",
@@ -953,7 +953,7 @@ const de: LandingContent = {
       ],
     },
     sizeWindows: "135 KB",
-    sizeMac: "1,2 MB",
+    sizeMac: "1,3 MB",
     freeLabel: "kostenlos",
     windowsWarning: {
       eyebrow: "Windows · SmartScreen",
@@ -1206,7 +1206,7 @@ const es: LandingContent = {
     eyebrow: "Descargas",
     title: { pre: "Elige ", accent: "tu versión" },
     description:
-      "Windows 1.4 · macOS 1.1.3 · Gratis · Windows 8, 10 y 11 · macOS 12 o posterior. La misma herramienta en todos tus dispositivos.",
+      "Windows 1.4 · macOS 1.4 · Gratis · Windows 8, 10 y 11 · macOS 12 o posterior. La misma herramienta en todos tus dispositivos.",
     recommended: "Recomendado para tu dispositivo",
     windows: {
       title: "Windows",
@@ -1263,7 +1263,7 @@ const es: LandingContent = {
       ],
     },
     sizeWindows: "135 KB",
-    sizeMac: "1,2 MB",
+    sizeMac: "1,3 MB",
     freeLabel: "gratis",
     windowsWarning: {
       eyebrow: "Windows · SmartScreen",
