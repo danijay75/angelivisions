@@ -17,10 +17,14 @@ const languageAlternates: Record<string, string> = Object.fromEntries(
 
 languageAlternates["x-default"] = absolutePath("fr")
 
+function toAbsoluteUrl(url: string): string {
+  return /^https?:\/\//i.test(url) ? url : `${BASE_URL}${url}`
+}
+
 const downloadUrls = [
-  `${BASE_URL}${release.windowsInstallerUrl}`,
-  `${BASE_URL}${release.windowsPortableUrl}`,
-  `${BASE_URL}${release.macUniversalUrl}`,
+  toAbsoluteUrl(release.windowsInstallerUrl),
+  toAbsoluteUrl(release.windowsPortableUrl),
+  toAbsoluteUrl(release.macUniversalUrl),
 ]
 
 export function buildMetadata(locale: PageLocale): Metadata {

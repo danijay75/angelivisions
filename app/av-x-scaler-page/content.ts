@@ -93,6 +93,7 @@ export type LandingContent = {
       title: string
       description: string
       steps: string[]
+      checksumsCta: string
       githubCta: string
     }
   }
@@ -300,7 +301,7 @@ const fr: LandingContent = {
         "Accélération DirectML / NVENC / QSV / AMF",
         "Désinstallation propre via Windows",
       ],
-      cta: "Télécharger l’installateur (.exe)",
+      cta: "Télécharger l’installateur (.zip)",
     },
     windowsPortable: {
       title: "Windows — Version portable",
@@ -311,7 +312,7 @@ const fr: LandingContent = {
         "Mêmes fonctionnalités IA & codecs Haute Qualité",
         "Aucune modification de la base de registre",
       ],
-      cta: "Télécharger la version portable",
+      cta: "Télécharger la version portable (.zip)",
     },
     macUniversal: {
       title: "macOS — DMG Universel",
@@ -329,7 +330,7 @@ const fr: LandingContent = {
     installWin: {
       title: "Installation rapide — Windows",
       steps: [
-        "Téléchargez l’installateur (.exe) ou la version portable.",
+        "Téléchargez et décompressez l’archive .zip (installateur ou version portable), puis lancez l’exécutable .exe.",
         "Si Windows SmartScreen affiche un avertissement (exécutable non encore signé), cliquez sur « Informations complémentaires » puis « Exécuter quand même ».",
         "Acceptez la notice d’utilisation locale au premier lancement et importez votre premier média.",
       ],
@@ -342,8 +343,8 @@ const fr: LandingContent = {
         "Acceptez les conditions locales et sélectionnez vos vidéos à agrandir ou transcoder.",
       ],
     },
-    sizeWindowsSetup: "Installateur .exe",
-    sizeWindowsPortable: "Portable .exe",
+    sizeWindowsSetup: "Archive .zip (installateur)",
+    sizeWindowsPortable: "Archive .zip (portable)",
     sizeMac: "Universal .dmg",
     freeLabel: "gratuit · MIT",
     releaseNote: {
@@ -354,8 +355,9 @@ const fr: LandingContent = {
       steps: [
         "Tout le traitement vidéo et neuronal s’exécute localement sur votre carte graphique ou processeur.",
         "Aucune clé API ni création de compte n’est nécessaire.",
-        "Les binaires de release officiels et le code source restent consultables sur GitHub.",
+        "Les empreintes SHA-256 publiées permettent de vérifier l’intégrité de chaque téléchargement.",
       ],
+      checksumsCta: "Empreintes SHA-256",
       githubCta: "Voir la release sur GitHub",
     },
   },
@@ -596,7 +598,7 @@ const en: LandingContent = {
         "DirectML / NVENC / QSV / AMF acceleration",
         "Clean Windows uninstaller",
       ],
-      cta: "Download installer (.exe)",
+      cta: "Download installer (.zip)",
     },
     windowsPortable: {
       title: "Windows — Portable",
@@ -607,7 +609,7 @@ const en: LandingContent = {
         "All high-quality codecs & local AI models included",
         "Leaves Windows registry untouched",
       ],
-      cta: "Download portable (.exe)",
+      cta: "Download portable (.zip)",
     },
     macUniversal: {
       title: "macOS — Universal DMG",
@@ -625,7 +627,7 @@ const en: LandingContent = {
     installWin: {
       title: "Quick install — Windows",
       steps: [
-        "Download either the installer (.exe) or the portable build.",
+        "Download and extract the .zip archive (installer or portable build), then launch the .exe file.",
         "If Windows SmartScreen shows a warning on an unsigned build, click “More info” then “Run anyway”.",
         "Accept the local Terms notice on first launch and drop your first clip.",
       ],
@@ -638,8 +640,8 @@ const en: LandingContent = {
         "Accept the local terms notice and load your footage.",
       ],
     },
-    sizeWindowsSetup: "Installer .exe",
-    sizeWindowsPortable: "Portable .exe",
+    sizeWindowsSetup: "Installer .zip",
+    sizeWindowsPortable: "Portable .zip",
     sizeMac: "Universal .dmg",
     freeLabel: "free · MIT",
     releaseNote: {
@@ -650,8 +652,9 @@ const en: LandingContent = {
       steps: [
         "All video encoding and AI inference happen locally on your GPU or CPU.",
         "No API keys, cloud credits or user accounts required.",
-        "Official release artifacts and source code are hosted on GitHub.",
+        "Published SHA-256 checksums let you verify the integrity of every download.",
       ],
+      checksumsCta: "SHA-256 checksums",
       githubCta: "View release on GitHub",
     },
   },
@@ -892,7 +895,7 @@ const de: LandingContent = {
         "DirectML / NVENC / QSV / AMF Unterstützung",
         "Saubere Deinstallation über Windows",
       ],
-      cta: "Installer herunterladen (.exe)",
+      cta: "Installer laden (.zip)",
     },
     windowsPortable: {
       title: "Windows — Portable",
@@ -903,7 +906,7 @@ const de: LandingContent = {
         "Alle hochwertigen Codecs & lokalen KI-Modelle",
         "Keine Einträge in der Windows-Registry",
       ],
-      cta: "Portable laden (.exe)",
+      cta: "Portable laden (.zip)",
     },
     macUniversal: {
       title: "macOS — Universal DMG",
@@ -921,7 +924,7 @@ const de: LandingContent = {
     installWin: {
       title: "Schnellinstallation — Windows",
       steps: [
-        "Laden Sie den Installer (.exe) oder die Portable-Version herunter.",
+        "Laden und entpacken Sie das .zip-Archiv (Installer oder Portable) und starten Sie die .exe-Datei.",
         "Falls Windows SmartScreen bei unsignierten Builds warnt: „Weitere Informationen“ → „Trotzdem ausführen“ wählen.",
         "Lokale Nutzungsbedingungen einmalig bestätigen und Videos importieren.",
       ],
@@ -934,8 +937,8 @@ const de: LandingContent = {
         "Lokale Bedingungen bestätigen und Videoclips importieren.",
       ],
     },
-    sizeWindowsSetup: "Installer .exe",
-    sizeWindowsPortable: "Portable .exe",
+    sizeWindowsSetup: "Installer .zip",
+    sizeWindowsPortable: "Portable .zip",
     sizeMac: "Universal .dmg",
     freeLabel: "kostenlos · MIT",
     releaseNote: {
@@ -946,8 +949,9 @@ const de: LandingContent = {
       steps: [
         "Sämtliche Video- und KI-Berechnungen laufen lokal auf GPU oder CPU.",
         "Keine API-Schlüssel und kein Benutzerkonto erforderlich.",
-        "Offizielle Releases und Quellcode stehen auf GitHub bereit.",
+        "Veröffentlichte SHA-256-Prüfsummen ermöglichen die Integritätsprüfung jedes Downloads.",
       ],
+      checksumsCta: "SHA-256-Prüfsummen",
       githubCta: "Release auf GitHub ansehen",
     },
   },
@@ -1188,7 +1192,7 @@ const es: LandingContent = {
         "Aceleración DirectML / NVENC / QSV / AMF",
         "Desinstalación limpia desde Windows",
       ],
-      cta: "Descargar instalador (.exe)",
+      cta: "Descargar instalador (.zip)",
     },
     windowsPortable: {
       title: "Windows — Portable",
@@ -1199,7 +1203,7 @@ const es: LandingContent = {
         "Mismos códecs de alta calidad y modelos IA locales",
         "Sin cambios en el registro de Windows",
       ],
-      cta: "Descargar versión portable (.exe)",
+      cta: "Descargar versión portable (.zip)",
     },
     macUniversal: {
       title: "macOS — DMG Universal",
@@ -1217,7 +1221,7 @@ const es: LandingContent = {
     installWin: {
       title: "Instalación rápida — Windows",
       steps: [
-        "Descarga el instalador (.exe) o la versión portable.",
+        "Descarga y descomprime el archivo .zip (instalador o versión portable) y ejecuta el fichero .exe.",
         "Si Windows SmartScreen muestra un aviso en versiones sin firma, pulsa «Más información» y luego «Ejecutar de todas formas».",
         "Acepta los términos locales en el primer arranque e importa tus vídeos.",
       ],
@@ -1230,8 +1234,8 @@ const es: LandingContent = {
         "Acepta los términos locales y carga tus vídeos.",
       ],
     },
-    sizeWindowsSetup: "Instalador .exe",
-    sizeWindowsPortable: "Portable .exe",
+    sizeWindowsSetup: "Instalador .zip",
+    sizeWindowsPortable: "Portable .zip",
     sizeMac: "Universal .dmg",
     freeLabel: "gratis · MIT",
     releaseNote: {
@@ -1242,8 +1246,9 @@ const es: LandingContent = {
       steps: [
         "Todo el procesado de vídeo y la inferencia neuronal se ejecutan localmente en tu GPU o CPU.",
         "No requiere claves API ni creación de cuenta.",
-        "Las versiones oficiales y el código fuente están publicados en GitHub.",
+        "Las sumas SHA-256 publicadas permiten verificar la integridad de cada descarga.",
       ],
+      checksumsCta: "Sumas SHA-256",
       githubCta: "Ver versión en GitHub",
     },
   },

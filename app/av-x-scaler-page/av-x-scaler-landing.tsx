@@ -620,7 +620,7 @@ function Downloads({
       file: release.windowsInstallerUrl,
       version: VERSION,
       size: downloadsContent.sizeWindowsSetup,
-      format: ".exe",
+      format: ".zip",
       recommended: detectedOs === "windows",
     },
     {
@@ -630,7 +630,7 @@ function Downloads({
       file: release.windowsPortableUrl,
       version: VERSION,
       size: downloadsContent.sizeWindowsPortable,
-      format: ".exe",
+      format: ".zip",
       recommended: false,
     },
     {
@@ -713,18 +713,25 @@ function Downloads({
                     ))}
                   </ul>
 
-                  <a
-                    href={item.file}
-                    download
-                    className={`mt-7 inline-flex items-center justify-center gap-2 rounded-xl px-4 py-3 text-[13px] font-semibold transition duration-300 ${
-                      item.recommended
-                        ? "bg-[#4F7CAC] text-white shadow-lg shadow-[#4F7CAC]/30 hover:bg-[#5D8BBA]"
-                        : "border border-white/12 bg-white/[0.05] text-white hover:border-[#4F7CAC]/50 hover:bg-[#4F7CAC]/15"
-                    }`}
-                  >
-                    <Download className="h-4 w-4" />
-                    {item.cta}
-                  </a>
+                  {(() => {
+                    const isExternal = /^https?:\/\//i.test(item.file)
+                    return (
+                      <a
+                        href={item.file}
+                        download={isExternal ? undefined : true}
+                        target={isExternal ? "_blank" : undefined}
+                        rel={isExternal ? "noopener noreferrer" : undefined}
+                        className={`mt-7 inline-flex items-center justify-center gap-2 rounded-xl px-4 py-3 text-[13px] font-semibold transition duration-300 ${
+                          item.recommended
+                            ? "bg-[#4F7CAC] text-white shadow-lg shadow-[#4F7CAC]/30 hover:bg-[#5D8BBA]"
+                            : "border border-white/12 bg-white/[0.05] text-white hover:border-[#4F7CAC]/50 hover:bg-[#4F7CAC]/15"
+                        }`}
+                      >
+                        <Download className="h-4 w-4" />
+                        {item.cta}
+                      </a>
+                    )
+                  })()}
                   <p className="mt-2.5 text-center text-[10.5px] text-slate-500">
                     {item.size} · version {item.version} · {downloadsContent.freeLabel}
                   </p>
@@ -761,14 +768,24 @@ function Downloads({
 
               <div className="mt-4 flex flex-wrap gap-2">
                 <a
-                  href={release.githubReleaseUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href={release.checksumsUrl}
+                  download
                   className="inline-flex items-center justify-center gap-2 rounded-xl border border-white/12 bg-white/[0.05] px-4 py-2.5 text-[12px] font-semibold text-white transition hover:border-[#4F7CAC]/50 hover:bg-[#4F7CAC]/15"
                 >
-                  <ExternalLink className="h-3.5 w-3.5" />
-                  {releaseNote.githubCta}
+                  <ShieldCheck className="h-3.5 w-3.5" />
+                  {releaseNote.checksumsCta}
                 </a>
+                {release.githubReleaseUrl ? (
+                  <a
+                    href={release.githubReleaseUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center justify-center gap-2 rounded-xl border border-white/12 bg-white/[0.05] px-4 py-2.5 text-[12px] font-semibold text-white transition hover:border-[#4F7CAC]/50 hover:bg-[#4F7CAC]/15"
+                  >
+                    <ExternalLink className="h-3.5 w-3.5" />
+                    {releaseNote.githubCta}
+                  </a>
+                ) : null}
               </div>
             </div>
           </div>

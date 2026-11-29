@@ -7,7 +7,7 @@
 # Structure :
 #   /var/www/angelivisions/current   -> releases/<release>  (lien symbolique)
 #   /var/www/angelivisions/releases/...                     (une version par déploiement)
-#   /var/www/angelivisions/shared/    .env.local, uploads/, monitor.log, ecosystem.config.js
+#   /var/www/angelivisions/shared/    .env.local, uploads/, downloads/, monitor.log, ecosystem.config.js
 # ============================================================
 set -uo pipefail
 
@@ -63,6 +63,10 @@ log "== Déploiement de $REL (release active : ${PREV:-aucune}) =="
 # 1. Données partagées (jamais écrasées)
 rm -f "$DIR/.env.local"          && ln -s ../../shared/.env.local "$DIR/.env.local"
 rm -rf "$DIR/public/uploads"     && ln -s ../../../shared/uploads "$DIR/public/uploads"
+# Binaires AV X-Scaler (zip Windows, dmg macOS) : envoyés une seule fois par
+# .agent/publish-av-x-scaler.ps1, conservés d'une release à l'autre.
+mkdir -p "$SHARED/downloads/av-x-scaler" "$DIR/public/downloads"
+rm -rf "$DIR/public/downloads/av-x-scaler" && ln -s ../../../../shared/downloads/av-x-scaler "$DIR/public/downloads/av-x-scaler"
 rm -f "$DIR/data/monitor.log"    && ln -s ../../../shared/monitor.log "$DIR/data/monitor.log"
 chown -R ubuntu:ubuntu "$DIR"
 
