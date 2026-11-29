@@ -162,11 +162,11 @@ const fr: LandingContent = {
     badge: "Nouveau · Version 1.4",
     free: "Gratuit · 100 % local",
     kicker: "AV X-Scaler",
-    tagline: "Agrandissez et transcodez vos vidéos Studio localement, sans compromis",
+    tagline: "Agrandissez facilement toutes vos vidéos pour un rendu Très Haute Définition",
     title: {
-      pre: "L’upscaler ",
-      accent: "Studio & IA locale",
-      post: " pour vos vidéos haute définition",
+      pre: "Agrandissez facilement toutes vos vidéos pour un rendu ",
+      accent: "Très Haute Définition",
+      post: "",
     },
     description:
       "AV X-Scaler réunit le changement d’échelle ×1 à ×4, la super-résolution neuronale ONNX à la demande et les codecs professionnels 8-bit et 10-bit dans une interface sombre épurée. Tous vos fichiers restent sur votre machine.",
@@ -458,11 +458,11 @@ const en: LandingContent = {
     badge: "New · Version 1.4",
     free: "Free · 100% local",
     kicker: "AV X-Scaler",
-    tagline: "Studio video upscaling and transcoding, 100% local",
+    tagline: "Easily upscale all your videos for an Ultra High Definition result",
     title: {
-      pre: "The ",
-      accent: "Studio & Local AI",
-      post: " video upscaler for crisp high-resolution exports",
+      pre: "Easily upscale all your videos for an ",
+      accent: "Ultra High Definition",
+      post: " result",
     },
     description:
       "AV X-Scaler combines ×1 to ×4 scaling, on-demand ONNX neural super-resolution and 8-bit / 10-bit studio codecs inside a clean dark workspace. Every file stays on your machine.",
@@ -754,11 +754,11 @@ const de: LandingContent = {
     badge: "Neu · Version 1.4",
     free: "Kostenlos · 100 % lokal",
     kicker: "AV X-Scaler",
-    tagline: "Videos lokal hochskalieren und in Studio-Qualität transkodieren",
+    tagline: "Skalieren Sie alle Ihre Videos einfach für ein gestochen scharfes Ultra-HD-Ergebnis",
     title: {
-      pre: "Der ",
-      accent: "Studio- & KI-Upscaler",
-      post: " für gestochen scharfe Video-Exporte",
+      pre: "Skalieren Sie alle Ihre Videos einfach für ein ",
+      accent: "Ultra-HD-Ergebnis",
+      post: "",
     },
     description:
       "AV X-Scaler vereint Skalierung von ×1 bis ×4, optionale ONNX-KI-Super-Resolution sowie 8-Bit- und 10-Bit-Studio-Codecs in einer klaren dunklen Oberfläche — komplett offline.",
@@ -1050,11 +1050,11 @@ const es: LandingContent = {
     badge: "Nuevo · Versión 1.4",
     free: "Gratis · 100 % local",
     kicker: "AV X-Scaler",
-    tagline: "Escala y transcodifica tus vídeos de estudio en local, sin compromisos",
+    tagline: "Agranda fácilmente todos tus vídeos para un resultado en Muy Alta Definición",
     title: {
-      pre: "El escalador ",
-      accent: "Studio e IA local",
-      post: " para vídeos en alta definición",
+      pre: "Agranda fácilmente todos tus vídeos para un resultado en ",
+      accent: "Muy Alta Definición",
+      post: "",
     },
     description:
       "AV X-Scaler reúne escalado ×1 a ×4, superresolución neuronal ONNX bajo demanda y códecs profesionales de 8 y 10 bits en una interfaz oscura y clara. Todos tus archivos permanecen en tu equipo.",

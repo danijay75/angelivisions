@@ -408,7 +408,7 @@ function Hero({ content }: { content: LandingContent }) {
 
             <h1 className="mt-4 font-display text-[2.3rem] font-semibold leading-[1.08] tracking-[-0.035em] text-white sm:text-[2.9rem] lg:text-[3.35rem] xl:text-[3.65rem]">
               {hero.title.pre}
-              <span className="whitespace-nowrap bg-gradient-to-r from-[#8BB3DE] via-sky-300 to-[#4F7CAC] bg-clip-text text-transparent">
+              <span className="sm:whitespace-nowrap bg-gradient-to-r from-[#8BB3DE] via-sky-300 to-[#4F7CAC] bg-clip-text text-transparent">
                 {hero.title.accent}
               </span>
               {hero.title.post}
