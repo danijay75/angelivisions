@@ -286,7 +286,7 @@ function AppMock({ content }: { content: LandingContent }) {
             </div>
             <div className="divide-y divide-[#262930]/80 text-[10.5px]">
               <div className="grid grid-cols-[1.5fr_0.9fr_0.85fr_0.65fr_0.95fr] items-center gap-2 px-3 py-2.5">
-                <span className="truncate font-medium text-[#ECEEF2]">Clip_Studio.mov</span>
+                <span className="truncate font-medium text-[#ECEEF2]">Clip_Master.mov</span>
                 <span className="font-mono text-[10px] text-slate-400">1920×1080</span>
                 <span className="text-slate-300">ProRes 4444</span>
                 <span className="inline-flex w-fit rounded bg-[#4F7CAC]/20 px-1.5 py-0.5 text-[9px] font-semibold text-[#8BB3DE]">

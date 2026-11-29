@@ -132,7 +132,7 @@ export type LandingContent = {
 const fr: LandingContent = {
   lang: "fr",
   meta: {
-    title: "AV X-Scaler — Upscaler vidéo IA local & transcodeur Studio (Windows & macOS)",
+    title: "AV X-Scaler — Upscaler vidéo IA local & transcodeur Haute Qualité (Windows & macOS)",
     description:
       "Agrandissez et transcodez vos vidéos jusqu'en 4K/8K sans cloud : ProRes 4444, DNxHR, H.265 10-bit, couche alpha et super-résolution IA locale sur Windows et macOS.",
     keywords: [
@@ -191,7 +191,7 @@ const fr: LandingContent = {
     statusDone: "100 % · Prêt",
     statusQueue: "En attente",
     scaleLabel: "Échelle",
-    codecLabel: "Codec Studio",
+    codecLabel: "Codec Master",
     aiLabel: "Amélioration IA",
     aiNone: "Aucun",
     aiBalanced: "Équilibré · RealPLKSR",
@@ -202,7 +202,7 @@ const fr: LandingContent = {
   },
   features: {
     eyebrow: "Fonctionnalités",
-    title: { pre: "Précision Studio, ", accent: "puissance locale" },
+    title: { pre: "Qualité Master, ", accent: "puissance locale" },
     description:
       "Conçu pour les monteurs, motion designers et créateurs : chaque réglage critique est clair, prévisible et exécuté hors ligne.",
     items: [
@@ -217,7 +217,7 @@ const fr: LandingContent = {
           "Désactivée par défaut (« Aucun ») pour préserver l’image d’origine. Activez SPAN, RealPLKSR, Nomos ou votre propre modèle .onnx avec curseurs simplifiés Faible / Moyen / Fort.",
       },
       {
-        title: "Codecs Studio 8-bit & 10-bit",
+        title: "Codecs Haute Qualité 8-bit & 10-bit",
         description:
           "Exportez en Apple ProRes (Proxy à 4444), Avid DNxHR, DNxHD, H.264, H.265 ou AV1, avec piste audio intacte, supprimée ou transcodée en WAV 16/24-bit, ALAC, AAC ou MP3.",
       },
@@ -308,7 +308,7 @@ const fr: LandingContent = {
       compatibility: "Windows 10 et Windows 11 (64 bits)",
       bullets: [
         "Se lance directement depuis un dossier ou une clé USB",
-        "Mêmes fonctionnalités IA & codecs Studio",
+        "Mêmes fonctionnalités IA & codecs Haute Qualité",
         "Aucune modification de la base de registre",
       ],
       cta: "Télécharger la version portable",
@@ -410,7 +410,7 @@ const fr: LandingContent = {
     ],
   },
   footer: {
-    tagline: "Upscaler vidéo IA & transcodeur Studio",
+    tagline: "Upscaler vidéo IA & transcodeur Haute Qualité",
     description:
       "Application gratuite Windows & macOS développée par Angeli Visions pour agrandir et transcoder vos vidéos localement.",
     appColumn: "Application",
@@ -428,7 +428,7 @@ const fr: LandingContent = {
 const en: LandingContent = {
   lang: "en",
   meta: {
-    title: "AV X-Scaler — Local AI Video Upscaler & Studio Transcoder (Windows & macOS)",
+    title: "AV X-Scaler — Local AI Video Upscaler & High-Quality Transcoder (Windows & macOS)",
     description:
       "Upscale and transcode your videos up to 4K/8K offline with no cloud upload: ProRes 4444, DNxHR, H.265 10-bit, alpha channel detection and local ONNX AI super-resolution.",
     keywords: [
@@ -465,7 +465,7 @@ const en: LandingContent = {
       post: " result",
     },
     description:
-      "AV X-Scaler combines ×1 to ×4 scaling, on-demand ONNX neural super-resolution and 8-bit / 10-bit studio codecs inside a clean dark workspace. Every file stays on your machine.",
+      "AV X-Scaler combines ×1 to ×4 scaling, on-demand ONNX neural super-resolution and 8-bit / 10-bit mastering codecs inside a clean dark workspace. Every file stays on your machine.",
     ctaDownload: "Download for free",
     ctaFeatures: "Explore features",
     meta: ["Windows 10 & 11", "macOS Apple Silicon & Intel", "100% local, zero watermarks"],
@@ -487,7 +487,7 @@ const en: LandingContent = {
     statusDone: "100% · Ready",
     statusQueue: "Queued",
     scaleLabel: "Scale",
-    codecLabel: "Studio Codec",
+    codecLabel: "Master Codec",
     aiLabel: "AI Enhancement",
     aiNone: "None",
     aiBalanced: "Balanced · RealPLKSR",
@@ -498,7 +498,7 @@ const en: LandingContent = {
   },
   features: {
     eyebrow: "Features",
-    title: { pre: "Studio precision, ", accent: "local speed" },
+    title: { pre: "Mastering precision, ", accent: "local speed" },
     description:
       "Built for editors, motion designers and creators: clear controls, predictable results and offline execution.",
     items: [
@@ -513,7 +513,7 @@ const en: LandingContent = {
           "Defaults to None so source footage stays untouched unless requested. Enable SPAN, RealPLKSR, Nomos or custom .onnx models with intuitive Low / Medium / High sliders.",
       },
       {
-        title: "8-bit & 10-bit Studio codecs",
+        title: "8-bit & 10-bit High-Quality codecs",
         description:
           "Export to Apple ProRes (Proxy through 4444), Avid DNxHR, DNxHD, H.264, H.265 or AV1, with audio passthrough, removal or WAV 16/24-bit, ALAC, AAC and MP3 transcoding.",
       },
@@ -560,7 +560,7 @@ const en: LandingContent = {
     eyebrow: "How it works",
     title: { pre: "From raw clip to ", accent: "4K/8K master ", post: "in 3 steps" },
     description:
-      "No scripts or terminal commands: drop your footage, pick a studio profile and start exporting.",
+      "No scripts or terminal commands: drop your footage, pick a high-quality profile and start exporting.",
     items: [
       {
         title: "Import your videos",
@@ -604,7 +604,7 @@ const en: LandingContent = {
       compatibility: "Windows 10 & Windows 11 (64-bit)",
       bullets: [
         "Run directly from any folder or USB drive",
-        "All Studio codecs & local AI models included",
+        "All high-quality codecs & local AI models included",
         "Leaves Windows registry untouched",
       ],
       cta: "Download portable (.exe)",
@@ -701,12 +701,12 @@ const en: LandingContent = {
       {
         question: "Is AV X-Scaler completely free with no watermarks?",
         answer:
-          "Yes. Every resolution up to ×4, 10-bit studio codecs and batch exports are unlocked free of charge without watermarks or time limits.",
+          "Yes. Every resolution up to ×4, 10-bit mastering codecs and batch exports are unlocked free of charge without watermarks or time limits.",
       },
     ],
   },
   footer: {
-    tagline: "Local AI video upscaler & Studio transcoder",
+    tagline: "Local AI video upscaler & High-Quality transcoder",
     description:
       "Free Windows & macOS desktop tool by Angeli Visions to upscale and transcode footage locally.",
     appColumn: "Application",
@@ -724,7 +724,7 @@ const en: LandingContent = {
 const de: LandingContent = {
   lang: "de",
   meta: {
-    title: "AV X-Scaler — Lokaler KI-Video-Upscaler & Studio-Transcoder (Windows & macOS)",
+    title: "AV X-Scaler — Lokaler KI-Video-Upscaler & High-Quality-Transcoder (Windows & macOS)",
     description:
       "Videos lokal auf 4K/8K hochskalieren und transkodieren ohne Cloud: ProRes 4444, DNxHR, H.265 10-Bit, Alphakanal-Erkennung und ONNX-KI-Super-Resolution.",
     keywords: [
@@ -761,7 +761,7 @@ const de: LandingContent = {
       post: "",
     },
     description:
-      "AV X-Scaler vereint Skalierung von ×1 bis ×4, optionale ONNX-KI-Super-Resolution sowie 8-Bit- und 10-Bit-Studio-Codecs in einer klaren dunklen Oberfläche — komplett offline.",
+      "AV X-Scaler vereint Skalierung von ×1 bis ×4, optionale ONNX-KI-Super-Resolution sowie hochwertige 8-Bit- und 10-Bit-Codecs in einer klaren dunklen Oberfläche — komplett offline.",
     ctaDownload: "Kostenlos herunterladen",
     ctaFeatures: "Funktionen entdecken",
     meta: ["Windows 10 & 11", "macOS Apple Silicon & Intel", "100 % lokal ohne Wasserzeichen"],
@@ -783,7 +783,7 @@ const de: LandingContent = {
     statusDone: "100 % · Fertig",
     statusQueue: "Wartend",
     scaleLabel: "Faktor",
-    codecLabel: "Studio-Codec",
+    codecLabel: "Master-Codec",
     aiLabel: "KI-Verbesserung",
     aiNone: "Keine",
     aiBalanced: "Ausgewogen · RealPLKSR",
@@ -794,7 +794,7 @@ const de: LandingContent = {
   },
   features: {
     eyebrow: "Funktionen",
-    title: { pre: "Studio-Präzision, ", accent: "lokale Leistung" },
+    title: { pre: "Master-Präzision, ", accent: "lokale Leistung" },
     description:
       "Für Cutter, Motion Designer und Kreative: präzise Parameter, volle Kontrolle und Offline-Betrieb.",
     items: [
@@ -809,7 +809,7 @@ const de: LandingContent = {
           "Startet immer auf „Keine“, um Originalmaterial zu schützen. Aktivieren Sie bei Bedarf SPAN, RealPLKSR, Nomos oder eigene .onnx-Modelle mit einfachen Reglern (Schwach / Mittel / Stark).",
       },
       {
-        title: "8-Bit- & 10-Bit-Studio-Codecs",
+        title: "Hochwertige 8-Bit- & 10-Bit-Codecs",
         description:
           "Export in Apple ProRes (Proxy bis 4444), Avid DNxHR, DNxHD, H.264, H.265 oder AV1 — Audio unverändert übernehmen, entfernen oder in WAV 16/24-Bit, ALAC, AAC bzw. MP3 wandeln.",
       },
@@ -900,7 +900,7 @@ const de: LandingContent = {
       compatibility: "Windows 10 & Windows 11 (64-Bit)",
       bullets: [
         "Direkt aus jedem Ordner oder vom USB-Stick starten",
-        "Alle Studio-Codecs & lokalen KI-Modelle",
+        "Alle hochwertigen Codecs & lokalen KI-Modelle",
         "Keine Einträge in der Windows-Registry",
       ],
       cta: "Portable laden (.exe)",
@@ -1002,7 +1002,7 @@ const de: LandingContent = {
     ],
   },
   footer: {
-    tagline: "Lokaler KI-Video-Upscaler & Studio-Transcoder",
+    tagline: "Lokaler KI-Video-Upscaler & High-Quality-Transcoder",
     description:
       "Kostenlose Desktop-App für Windows & macOS von Angeli Visions für lokale Video-Skalierung und Transcodierung.",
     appColumn: "Anwendung",
@@ -1020,7 +1020,7 @@ const de: LandingContent = {
 const es: LandingContent = {
   lang: "es",
   meta: {
-    title: "AV X-Scaler — Escalador de vídeo IA local y transcodificador Studio (Windows & macOS)",
+    title: "AV X-Scaler — Escalador de vídeo IA local y transcodificador de Alta Calidad (Windows & macOS)",
     description:
       "Escala y transcodifica tus vídeos hasta 4K/8K sin subir nada a la nube: ProRes 4444, DNxHR, H.265 10 bits, detección de canal alfa y superresolución IA local.",
     keywords: [
@@ -1079,7 +1079,7 @@ const es: LandingContent = {
     statusDone: "100 % · Listo",
     statusQueue: "En cola",
     scaleLabel: "Escala",
-    codecLabel: "Códec Studio",
+    codecLabel: "Códec Máster",
     aiLabel: "Mejora IA",
     aiNone: "Ninguno",
     aiBalanced: "Equilibrado · RealPLKSR",
@@ -1090,7 +1090,7 @@ const es: LandingContent = {
   },
   features: {
     eyebrow: "Funciones",
-    title: { pre: "Precisión Studio, ", accent: "potencia local" },
+    title: { pre: "Precisión Máster, ", accent: "potencia local" },
     description:
       "Diseñado para editores, motion designers y creadores: controles claros, resultados predecibles y ejecución sin conexión.",
     items: [
@@ -1105,7 +1105,7 @@ const es: LandingContent = {
           "Inicia siempre en «Ninguno» para respetar el original. Activa SPAN, RealPLKSR, Nomos o un modelo .onnx propio con controles claros Bajo / Medio / Alto.",
       },
       {
-        title: "Códecs Studio de 8 y 10 bits",
+        title: "Códecs de Alta Calidad en 8 y 10 bits",
         description:
           "Exporta en Apple ProRes (Proxy hasta 4444), Avid DNxHR, DNxHD, H.264, H.265 o AV1, manteniendo, quitando o transcodificando audio a WAV 16/24 bits, ALAC, AAC o MP3.",
       },
@@ -1152,7 +1152,7 @@ const es: LandingContent = {
     eyebrow: "Cómo funciona",
     title: { pre: "Del archivo bruto al ", accent: "máster 4K/8K ", post: "en 3 pasos" },
     description:
-      "Sin scripts ni línea de comandos: importa tus clips, elige tu perfil Studio y exporta.",
+      "Sin scripts ni línea de comandos: importa tus clips, elige tu perfil de alta calidad y exporta.",
     items: [
       {
         title: "Importa tus vídeos",
@@ -1196,7 +1196,7 @@ const es: LandingContent = {
       compatibility: "Windows 10 y Windows 11 (64 bits)",
       bullets: [
         "Ejecuta desde cualquier carpeta o memoria USB",
-        "Mismos códecs Studio y modelos IA locales",
+        "Mismos códecs de alta calidad y modelos IA locales",
         "Sin cambios en el registro de Windows",
       ],
       cta: "Descargar versión portable (.exe)",
@@ -1298,7 +1298,7 @@ const es: LandingContent = {
     ],
   },
   footer: {
-    tagline: "Escalador de vídeo IA local y transcodificador Studio",
+    tagline: "Escalador de vídeo IA local y transcodificador de Alta Calidad",
     description:
       "Aplicación gratuita para Windows y macOS creada por Angeli Visions para escalar y transcodificar vídeo en local.",
     appColumn: "Aplicación",
