@@ -14,7 +14,7 @@ export const nuestraMision: MissionContent = {
       "Angeli Visions produce espectáculos en vivo, conciertos y contenidos audiovisuales. Nuestra diferencia se resume en tres compromisos: una gobernanza empresarial democrática, el reparto de beneficios con los colaboradores y un fondo dedicado a la promoción de la cultura europea.",
   },
   facts: [
-    { value: "ESS", label: "Economía Social y Solidaria" },
+    { value: "Partidario ESS", label: "Economía Social y Solidaria" },
     { value: "Hasta 49 %", label: "de los beneficios compartidos con los colaboradores" },
     { value: "Hasta 33 %", label: "de los beneficios dedicados al fondo cultural" },
   ],

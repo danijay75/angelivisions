@@ -14,7 +14,7 @@ export const ourMission: MissionContent = {
       "Angeli Visions produces live shows, concerts and audiovisual content. What sets us apart comes down to three commitments: democratic corporate governance, profit sharing with our team, and a fund dedicated to promoting European culture.",
   },
   facts: [
-    { value: "SSE", label: "Social and Solidarity Economy" },
+    { value: "SSE Advocate", label: "Social and Solidarity Economy" },
     { value: "Up to 49%", label: "of profits shared with the team" },
     { value: "Up to 33%", label: "of profits dedicated to the cultural fund" },
   ],
