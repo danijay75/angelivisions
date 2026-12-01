@@ -9,7 +9,7 @@ export const notreMission: MissionContent = {
   hero: {
     eyebrow: "Angeli Visions",
     title: "Notre mission",
-    subtitle: "Une justice sociale et économique pour la culture",
+    subtitle: "Une économie Juste et Partagée pour la Culture",
     lead:
       "Angeli Visions produit des spectacles vivants, des concerts et des contenus audiovisuels. Notre différence tient en trois engagements : une gouvernance d'entreprise démocratique, un partage des bénéfices avec les collaborateurs et un fonds dédié à la promotion de la culture européenne.",
   },
