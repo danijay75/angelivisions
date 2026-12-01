@@ -358,7 +358,7 @@ const fr: LandingContent = {
         "Les empreintes SHA-256 publiées permettent de vérifier l’intégrité de chaque téléchargement.",
       ],
       checksumsCta: "Empreintes SHA-256",
-      githubCta: "Voir la release sur GitHub",
+      githubCta: "Voir le dépôt sur GitHub",
     },
   },
   donation: {
@@ -655,7 +655,7 @@ const en: LandingContent = {
         "Published SHA-256 checksums let you verify the integrity of every download.",
       ],
       checksumsCta: "SHA-256 checksums",
-      githubCta: "View release on GitHub",
+      githubCta: "View repository on GitHub",
     },
   },
   donation: {
@@ -952,7 +952,7 @@ const de: LandingContent = {
         "Veröffentlichte SHA-256-Prüfsummen ermöglichen die Integritätsprüfung jedes Downloads.",
       ],
       checksumsCta: "SHA-256-Prüfsummen",
-      githubCta: "Release auf GitHub ansehen",
+      githubCta: "Repository auf GitHub ansehen",
     },
   },
   donation: {
@@ -1249,7 +1249,7 @@ const es: LandingContent = {
         "Las sumas SHA-256 publicadas permiten verificar la integridad de cada descarga.",
       ],
       checksumsCta: "Sumas SHA-256",
-      githubCta: "Ver versión en GitHub",
+      githubCta: "Ver repositorio en GitHub",
     },
   },
   donation: {

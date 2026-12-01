@@ -5,5 +5,5 @@
   "windowsPortableUrl": "/downloads/av-x-scaler/AV-X-Scaler-1.4-windows-portable.zip",
   "macUniversalUrl": "/downloads/av-x-scaler/AV-X-Scaler-1.4-macos-universal.dmg",
   "checksumsUrl": "/downloads/av-x-scaler/SHA256SUMS.txt",
-  "githubReleaseUrl": ""
+  "githubReleaseUrl": "https://github.com/danijay75/av-x-scaler"
 }
