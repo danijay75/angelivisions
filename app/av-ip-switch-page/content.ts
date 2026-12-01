@@ -43,7 +43,7 @@ export type LandingContent = {
     aria: string
     title: string
     admin: string
-    tabs: { adapters: string; ping: string }
+    tabs: { adapters: string; ping: string; scan: string }
     connected: string
     dhcp: string
     static: string
@@ -179,7 +179,7 @@ const fr: LandingContent = {
       "Aperçu de l'interface d'AV IP-Switch : une carte Ethernet avec le choix DHCP ou adresse fixe, les champs adresse IP, masque et passerelle, le bouton de test et le bouton Changer.",
     title: "AV IP-Switch",
     admin: "Administrateur",
-    tabs: { adapters: "Cartes réseau", ping: "Test de ping" },
+    tabs: { adapters: "Cartes réseau", ping: "Test de ping", scan: "Scan réseaux (Beta)" },
     connected: "Connecté",
     dhcp: "DHCP",
     static: "Adresse fixe",
@@ -255,6 +255,11 @@ const fr: LandingContent = {
       {
         title: "Activation des cartes",
         description: "Activez ou désactivez une interface sans quitter l’application.",
+      },
+      {
+        title: "Scan réseaux (Beta)",
+        description:
+          "Découvrez les machines du réseau local (IP, MAC, nom, système) sur Windows et macOS.",
       },
     ],
   },
@@ -349,7 +354,7 @@ const fr: LandingContent = {
       ],
     },
     sizeWindows: "135 Ko",
-    sizeMac: "1,3 Mo",
+    sizeMac: "1,5 Mo",
     freeLabel: "gratuit",
     windowsWarning: {
       eyebrow: "Windows · SmartScreen",
@@ -485,7 +490,7 @@ const en: LandingContent = {
       "Preview of the AV IP-Switch interface: an Ethernet adapter with DHCP or static address, the IP address, mask and gateway fields, and the test and apply buttons.",
     title: "AV IP-Switch",
     admin: "Administrator",
-    tabs: { adapters: "Network adapters", ping: "Ping test" },
+    tabs: { adapters: "Network adapters", ping: "Ping test", scan: "Network scan (Beta)" },
     connected: "Connected",
     dhcp: "DHCP",
     static: "Static IP",
@@ -561,6 +566,11 @@ const en: LandingContent = {
       {
         title: "Adapter on/off",
         description: "Enable or disable an interface without leaving the app.",
+      },
+      {
+        title: "Network scan (Beta)",
+        description:
+          "Discover local network machines (IP, MAC, hostname, OS) on Windows and macOS.",
       },
     ],
   },
@@ -643,7 +653,7 @@ const en: LandingContent = {
       ],
     },
     sizeWindows: "135 KB",
-    sizeMac: "1.3 MB",
+    sizeMac: "1.5 MB",
     freeLabel: "free",
     windowsWarning: {
       eyebrow: "Windows · SmartScreen",
@@ -783,7 +793,7 @@ const de: LandingContent = {
       "Vorschau der AV-IP-Switch-Oberfläche: ein Ethernet-Adapter mit DHCP oder fester Adresse, den Feldern IP-Adresse, Subnetzmaske und Gateway sowie den Schaltflächen Testen und Ändern.",
     title: "AV IP-Switch",
     admin: "Administrator",
-    tabs: { adapters: "Netzwerkadapter", ping: "Ping-Test" },
+    tabs: { adapters: "Netzwerkadapter", ping: "Ping-Test", scan: "Netzwerk-Scan (Beta)" },
     connected: "Verbunden",
     dhcp: "DHCP",
     static: "Feste Adresse",
@@ -859,6 +869,11 @@ const de: LandingContent = {
       {
         title: "Adapter aktivieren",
         description: "Aktivieren oder deaktivieren Sie eine Schnittstelle, ohne die App zu verlassen.",
+      },
+      {
+        title: "Netzwerk-Scan (Beta)",
+        description:
+          "Erkennen Sie Geräte im lokalen Netzwerk (IP, MAC, Hostname, System) unter Windows und macOS.",
       },
     ],
   },
@@ -953,7 +968,7 @@ const de: LandingContent = {
       ],
     },
     sizeWindows: "135 KB",
-    sizeMac: "1,3 MB",
+    sizeMac: "1,5 MB",
     freeLabel: "kostenlos",
     windowsWarning: {
       eyebrow: "Windows · SmartScreen",
@@ -1093,7 +1108,7 @@ const es: LandingContent = {
       "Vista previa de la interfaz de AV IP-Switch: un adaptador Ethernet con DHCP o dirección fija, los campos de dirección IP, máscara y puerta de enlace, y los botones Probar y Cambiar.",
     title: "AV IP-Switch",
     admin: "Administrador",
-    tabs: { adapters: "Adaptadores de red", ping: "Prueba de ping" },
+    tabs: { adapters: "Adaptadores de red", ping: "Prueba de ping", scan: "Escaneo de red (Beta)" },
     connected: "Conectado",
     dhcp: "DHCP",
     static: "Dirección fija",
@@ -1169,6 +1184,11 @@ const es: LandingContent = {
       {
         title: "Activación de adaptadores",
         description: "Activa o desactiva una interfaz sin salir de la aplicación.",
+      },
+      {
+        title: "Escaneo de red (Beta)",
+        description:
+          "Descubre los equipos de la red local (IP, MAC, nombre, sistema) en Windows y macOS.",
       },
     ],
   },
@@ -1263,7 +1283,7 @@ const es: LandingContent = {
       ],
     },
     sizeWindows: "135 KB",
-    sizeMac: "1,3 MB",
+    sizeMac: "1,5 MB",
     freeLabel: "gratis",
     windowsWarning: {
       eyebrow: "Windows · SmartScreen",

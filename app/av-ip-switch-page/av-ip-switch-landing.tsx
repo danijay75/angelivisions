@@ -278,6 +278,7 @@ function AppMock({ content }: { content: LandingContent }) {
             {mock.tabs.adapters}
           </span>
           <span className="px-3 pb-2.5 text-[11px] font-medium text-slate-500">{mock.tabs.ping}</span>
+          <span className="px-3 pb-2.5 text-[11px] font-medium text-slate-500">{mock.tabs.scan}</span>
         </div>
 
         <div className="space-y-3 p-4">
