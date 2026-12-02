@@ -232,7 +232,7 @@ const es = {
     legalInfo2: "Licencia de empresario de espectáculos n° PLATESV-D-2022-000968",
     essInfo: "La empresa es miembro de la Economía Social y Solidaria (ESS). Luchamos contra todas las formas de discriminación y violencia sexista.",
     kitLink: "Consulte la certificación aquí.",
-    missionTeaser: "Descubra nuestra misión social por una Cultura justa y equitativa.",
+    missionTeaser: "Descubra nuestra misión empresarial por una Cultura Justa y Equitativa.",
     missionLink: "Nuestra misión",
     contacts: "Contacto",
     newsletterTitle: "Boletín informativo",
