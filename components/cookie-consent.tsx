@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 import { Cookie, Shield, Settings, X } from "lucide-react"
 import { useI18n } from "@/components/i18n/i18n-provider"
+import { COOKIE_CONSENT_STORAGE_KEY, updateGoogleConsent } from "@/lib/google-consent"
 
 declare global {
   interface Window {
@@ -26,7 +27,7 @@ export default function CookieConsent() {
 
   useEffect(() => {
     try {
-      const cookieConsent = localStorage.getItem("cookieConsent")
+      const cookieConsent = localStorage.getItem(COOKIE_CONSENT_STORAGE_KEY)
       if (cookieConsent) {
         try {
           const parsed = JSON.parse(cookieConsent)
@@ -57,7 +58,7 @@ export default function CookieConsent() {
     // Provide a global method to reopen the cookie preferences overlay anywhere in the app
     window.openCookiePreferences = () => {
       try {
-        const saved = localStorage.getItem("cookieConsent")
+        const saved = localStorage.getItem(COOKIE_CONSENT_STORAGE_KEY)
         if (saved) {
           const parsed = JSON.parse(saved)
           setPreferences({
@@ -88,13 +89,17 @@ export default function CookieConsent() {
       functional: true,
       timestamp: new Date().toISOString(),
     }
+    setPreferences({
+      necessary: true,
+      analytics: true,
+      marketing: true,
+      functional: true,
+    })
     try {
-      localStorage.setItem("cookieConsent", JSON.stringify(consentData))
+      localStorage.setItem(COOKIE_CONSENT_STORAGE_KEY, JSON.stringify(consentData))
     } catch (e) { }
+    updateGoogleConsent(consentData)
     setIsVisible(false)
-
-    // Here you would typically initialize your analytics, marketing tools, etc.
-    console.log("All cookies accepted")
   }
 
   const rejectAll = () => {
@@ -105,12 +110,17 @@ export default function CookieConsent() {
       functional: false,
       timestamp: new Date().toISOString(),
     }
+    setPreferences({
+      necessary: true,
+      analytics: false,
+      marketing: false,
+      functional: false,
+    })
     try {
-      localStorage.setItem("cookieConsent", JSON.stringify(consentData))
+      localStorage.setItem(COOKIE_CONSENT_STORAGE_KEY, JSON.stringify(consentData))
     } catch (e) { }
+    updateGoogleConsent(consentData)
     setIsVisible(false)
-
-    console.log("Only necessary cookies accepted")
   }
 
   const savePreferences = () => {
@@ -119,11 +129,10 @@ export default function CookieConsent() {
       timestamp: new Date().toISOString(),
     }
     try {
-      localStorage.setItem("cookieConsent", JSON.stringify(consentData))
+      localStorage.setItem(COOKIE_CONSENT_STORAGE_KEY, JSON.stringify(consentData))
     } catch (e) { }
+    updateGoogleConsent(consentData)
     setIsVisible(false)
-
-    console.log("Custom preferences saved:", preferences)
   }
 
   const togglePreference = (key: keyof typeof preferences) => {

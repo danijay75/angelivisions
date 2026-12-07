@@ -80,11 +80,25 @@ export const metadata: Metadata = {
 }
 
 import { Toaster } from "sonner"
+import { gtmId } from "@/lib/public-config"
+import { buildGtmInitScript, isValidGtmId } from "@/lib/google-consent"
+import { GoogleTagManagerNoScript } from "@/components/google-tag-manager-noscript"
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
+  const activeGtmId = isValidGtmId(gtmId) ? gtmId : ""
+
   return (
     <html suppressHydrationWarning lang="fr">
+      <head>
+        {activeGtmId ? (
+          <script
+            id="gtm-consent-init"
+            dangerouslySetInnerHTML={{ __html: buildGtmInitScript(activeGtmId) }}
+          />
+        ) : null}
+      </head>
       <body className={`${spaceGrotesk.variable} ${poppins.variable} font-sans min-h-screen antialiased`}>
+        {activeGtmId ? <GoogleTagManagerNoScript gtmId={activeGtmId} /> : null}
         <Toaster position="top-center" richColors />
         <script
           type="application/ld+json"
