@@ -230,7 +230,7 @@ export default function PartnersManager() {
                     <Card className="bg-white/5 border-white/10 overflow-hidden">
                       <div className="relative h-32 flex items-center justify-center p-4 bg-white/10">
                         {p.logo ? (
-                          <img src={p.logo} alt={p.name} className="max-w-full max-h-full object-contain mix-blend-screen" />
+                          <img src={p.logo} alt={p.name} className="max-w-full max-h-full object-contain rounded-xl mix-blend-screen" />
                         ) : (
                           <div className="text-white/30 text-sm">Aucun logo</div>
                         )}

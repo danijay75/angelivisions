@@ -107,7 +107,7 @@ export default function PartnersSection() {
                       alt={partner.name}
                       width={160}
                       height={100}
-                      className="w-full h-full object-contain grayscale opacity-40 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-500 ease-out"
+                      className="w-auto h-auto max-w-full max-h-full object-contain rounded-2xl grayscale opacity-40 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-500 ease-out"
                     />
                   </div>
                 </a>
