@@ -234,6 +234,7 @@ const es = {
     kitLink: "Consulte la certificación aquí.",
     missionTeaser: "Descubra nuestra misión empresarial por una Cultura Justa y Equitativa.",
     missionLink: "Nuestra misión",
+    openSourceTitle: "Nuestro software de código abierto",
     contacts: "Contacto",
     newsletterTitle: "Boletín informativo",
     newsletterFirstName: "Nombre",

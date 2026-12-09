@@ -240,6 +240,7 @@ const fr = {
     kitLink: "Consultez la certification ici.",
     missionTeaser: "Découvrez notre mission entrepreneuriale pour une Culture Juste et Équitable.",
     missionLink: "Notre mission",
+    openSourceTitle: "Nos logiciels Open Source",
     contacts: "Contact",
     newsletterTitle: "Newsletter",
     newsletterFirstName: "Prénom",

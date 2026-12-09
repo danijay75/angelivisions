@@ -69,6 +69,10 @@ export default function Footer() {
       { label: t("nav.prestation"), href: `/${lang}/services` },
       { label: lang === "en" ? "Shows Catalog" : lang === "es" ? "Catálogo de espectáculos" : "Catalogue de spectacles", href: `/${lang}/spectacles` },
     ],
+    openSource: [
+      { label: "AV IP-Switch", href: `/${lang}/av-ip-switch` },
+      { label: "AV X-Scaler", href: `/${lang}/av-x-scaler` },
+    ],
   }
 
   const socialLinks = [
@@ -186,6 +190,29 @@ export default function Footer() {
                 <span className="w-1.5 h-1.5 rounded-full bg-amber-500/0 group-hover:bg-amber-500 mr-0 group-hover:mr-3 mt-2 transition-all duration-300 shadow-[0_0_8px_rgba(251,191,36,0.6)] shrink-0" />
                 <span>{t("footer.missionTeaser")}</span>
               </Link>
+            </div>
+
+            {/* Open Source Software */}
+            <div className="mt-10">
+              <h3 className="text-white font-display font-medium text-lg mb-4 uppercase tracking-widest text-[10px]">
+                {t("footer.openSourceTitle")}
+              </h3>
+              <ul role="list" className="space-y-4">
+                {footerLinks.openSource.map((link) => (
+                  <li key={link.label}>
+                    <a
+                      href={link.href}
+                      className="text-sm text-slate-400 hover:text-amber-500 font-display transition-all duration-300 flex items-center group"
+                    >
+                      <span
+                        aria-hidden="true"
+                        className="w-1.5 h-1.5 rounded-full bg-amber-500/0 group-hover:bg-amber-500 mr-0 group-hover:mr-3 transition-all duration-300 shadow-[0_0_8px_rgba(251,191,36,0.6)]"
+                      />
+                      {link.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
             </div>
           </motion.div>
 
