@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 import { Video, Upload, X, Trash2, Loader2, Play, LinkIcon } from "lucide-react"
 import { Input } from "@/components/ui/input"
+import { parseVideoUrl } from "@/lib/video-utils"
 
 interface VideoUploadProps {
   videos: string[]
@@ -203,7 +204,9 @@ export default function VideoUpload({ videos, onVideosChange, maxVideos = 10, la
       {videos.length > 0 && (
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4">
           <AnimatePresence mode="popLayout">
-            {videos.map((video, index) => (
+            {videos.map((video, index) => {
+              const parsed = parseVideoUrl(video)
+              return (
               <motion.div
                 key={video + index}
                 layout
@@ -213,7 +216,7 @@ export default function VideoUpload({ videos, onVideosChange, maxVideos = 10, la
                 className="relative group h-40"
               >
                 <div className="relative h-full w-full overflow-hidden rounded-2xl bg-white/[0.03] border border-white/10 group-hover:border-white/20 transition-all duration-300 shadow-xl">
-                  {video.match(/\.(mp4|webm|ogg|mov)(\?.*)?$/i) || video.includes('vps-') ? (
+                  {parsed.provider === "direct" && (video.match(/\.(mp4|webm|ogg|mov)(\?.*)?$/i) || video.includes('vps-')) ? (
                     <video
                       src={video}
                       className="w-full h-full object-cover"
@@ -222,10 +225,24 @@ export default function VideoUpload({ videos, onVideosChange, maxVideos = 10, la
                       onMouseOver={(e) => e.currentTarget.play()}
                       onMouseOut={(e) => e.currentTarget.pause()}
                     />
+                  ) : parsed.thumbnailUrl ? (
+                    <div className="relative w-full h-full">
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img
+                        src={parsed.thumbnailUrl}
+                        alt={`Aperçu YouTube ${index + 1}`}
+                        className="w-full h-full object-cover"
+                      />
+                      <span className="absolute top-2 left-2 rounded-md bg-red-600/90 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-white shadow">
+                        YouTube
+                      </span>
+                    </div>
                   ) : (
                     <div className="w-full h-full flex flex-col items-center justify-center bg-gradient-to-br from-white/5 to-white/10 text-white/40 gap-2">
                       <Video className="w-8 h-8" />
-                      <span className="text-[10px] uppercase tracking-tighter opacity-50 px-2 text-center">Lien Externe / Streaming</span>
+                      <span className="text-[10px] uppercase tracking-tighter opacity-50 px-2 text-center">
+                        {parsed.provider === "vimeo" ? "Vimeo" : "Lien Externe / Streaming"}
+                      </span>
                     </div>
                   )}
                   
@@ -259,7 +276,8 @@ export default function VideoUpload({ videos, onVideosChange, maxVideos = 10, la
                   <span className={`w-1.5 h-1.5 rounded-full ${video.startsWith('http') ? 'bg-purple-500' : 'bg-emerald-500'} shadow-[0_0_5px_rgba(168,85,247,0.5)]`} />
                 </div>
               </motion.div>
-            ))}
+              )
+            })}
           </AnimatePresence>
         </div>
       )}
