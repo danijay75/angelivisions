@@ -3,7 +3,6 @@
 import Image from "next/image"
 import type { Project } from "@/data/projects"
 import { Badge } from "@/components/ui/badge"
-import { Card, CardContent } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
 import {
   Calendar,
@@ -172,22 +171,18 @@ export default function ProjectPageClient({ project }: Props) {
           </div>
         </header>
 
-        <div className="grid gap-8 md:grid-cols-5">
-          <Card className="md:col-span-3 overflow-hidden bg-white/5 border-white/10">
-            <CardContent className="p-0">
-              <div className="relative w-full aspect-[16/9]">
-                <Image
-                  src={mainSrc || "/placeholder.svg"}
-                  alt={`${t("audio.coverAlt")} ${project.title}`}
-                  fill
-                  priority
-                  unoptimized={isRemote}
-                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 66vw, 800px"
-                  className="object-cover"
-                />
-              </div>
-            </CardContent>
-          </Card>
+        <div className="grid gap-8 md:grid-cols-5 md:items-start">
+          <div className="md:col-span-3 self-start relative w-full aspect-video overflow-clip rounded-2xl border border-white/10 bg-black/40 shadow-2xl">
+            <Image
+              src={mainSrc || "/placeholder.svg"}
+              alt={`${t("audio.coverAlt")} ${project.title}`}
+              fill
+              priority
+              unoptimized={isRemote}
+              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 60vw, 720px"
+              className="object-cover"
+            />
+          </div>
           <div className="md:col-span-2 space-y-6">
             {project.description && (
               <div
